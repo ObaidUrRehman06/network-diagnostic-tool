@@ -1,0 +1,177 @@
+"""
+Main entry point for the Network Diagnostic Tool
+"""
+
+from src.parsers import parse_kv_line
+
+
+def main():
+    print("Network Diagnostic Tool started")
+
+    sample = "ts=2026-01-21 level=INFO event=attach imsi=12345 cell=OULU001"
+    parsed = parse_kv_line(sample)
+
+    print("Sample input:")
+    print(sample)
+    print("\nParsed output:")
+    print(parsed)
+
+
+if __name__ == "__main__":
+    main()"""
+Main entry point for the Network Diagnostic Tool
+"""
+
+from src.parsers import parse_kv_line
+
+
+def main():
+    print("Network Diagnostic Tool started")
+
+    sample = "ts=2026-01-21 level=INFO event=attach imsi=12345 cell=OULU001"
+    parsed = parse_kv_line(sample)
+
+    print("Sample input:")
+    print(sample)
+    print("\nParsed output:")
+    print(parsed)
+
+
+if __name__ == "__main__":
+    main()
+"""
+Main entry point for the Network Diagnostic Tool
+"""
+
+from src.parsers import parse_kv_line
+
+
+def main():
+    print("Network Diagnostic Tool started")
+
+    sample = "ts=2026-01-21 level=INFO event=attach imsi=12345 cell=OULU001"
+    parsed = parse_kv_line(sample)
+
+    print("Sample input:")
+    print(sample)
+    print("\nParsed output:")
+    print(parsed)
+
+
+if __name__ == "__main__":
+    main()
+a"""
+Main entry point for the Network Diagnostic Tool
+"""
+
+from src.parsers import parse_kv_line
+
+
+def main():
+    print("Network Diagnostic Tool started")
+
+    sample = "ts=2026-01-21 level=INFO event=attach imsi=12345 cell=OULU001"
+    parsed = parse_kv_line(sample)
+
+    print("Sample input:")
+    print(sample)
+    print("\nParsed output:")
+    print(parsed)
+
+
+if __name__ == "__main__":
+    main()
+a"""
+Main entry point for the Network Diagnostic Tool
+"""
+
+from src.parsers import parse_kv_line
+
+
+def main():
+    print("Network Diagnostic Tool started")
+
+    sample = "ts=2026-01-21 level=INFO event=attach imsi=12345 cell=OULU001"
+    parsed = parse_kv_line(sample)
+
+    print("Sample input:")
+    print(sample)
+    print("\nParsed output:")
+    print(parsed)
+
+
+if __name__ == "__main__":
+    main()
+a"""
+Main entry point for the Network Diagnostic Tool
+"""
+
+from src.parsers import parse_kv_line
+
+
+def main():
+    print("Network Diagnostic Tool started")
+
+    sample = "ts=2026-01-21 level=INFO event=attach imsi=12345 cell=OULU001"
+    parsed = parse_kv_line(sample)
+
+    print("Sample input:")
+    print(sample)
+    print("\nParsed output:")
+    print(parsed)
+
+
+if __name__ == "__main__":
+    main()
+"""
+Main entry point for the Network Diagnostic Tool
+"""
+
+from src.parsers import parse_kv_line
+
+
+def main():
+    print("Network Diagnostic Tool started")
+
+    sample = "ts=2026-01-21 level=INFO event=attach imsi=12345 cell=OULU001"
+    parsed = parse_kv_line(sample)
+
+    print("Sample input:")
+    print(sample)
+    print("\nParsed output:")
+    print(parsed)
+
+
+if __name__ == "__main__":
+    main()
+"""
+Main entry point for the Network Diagnostic Tool
+"""
+
+from parsers import parse_kv_line
+
+
+def main():
+    print("Network Diagnostic Tool started")
+
+    sample = "ts=2026-01-21 level=INFO event=attach imsi=12345 cell=OULU001"
+    parsed = parse_kv_line(sample)
+
+    print("Sample input:")
+    print(sample)
+    print("\nParsed output:")
+    print(parsed)
+
+
+if __name__ == "__main__":
+    main()
+"""
+Main entry point for the Network Diagnostic Tool
+"""
+
+def main():
+    print("Network Diagnostic Tool started")
+
+if __name__ == "__main__":
+    main()
+
